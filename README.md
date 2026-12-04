@@ -14,11 +14,11 @@ x install doggo
 
 ## Code insight
 
-Total: **13,765** lines of code across **65** files in the top 5 languages.
+Total: **13,800** lines of code across **65** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,860 | 911 | 1,435 | 53 |
+| Go | 11,895 | 912 | 1,438 | 53 |
 | Css | 642 | 20 | 121 | 3 |
 | Sh | 416 | 6 | 82 | 3 |
 | JavaScript | 377 | 20 | 69 | 4 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.2` (2026-10-22)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-12-03
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 4,568 · **Forks**: 153 · **Open issues**: 109 · **Contributors**: 41
+- **Stars**: 4,571 · **Forks**: 154 · **Open issues**: 109 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 83 · **Open PRs**: 0 · **Closed issues**: 107 · **Open issues**: 2 · **Commits**: 289
+- **Releases**: 48 · **Merged PRs**: 83 · **Open PRs**: 0 · **Closed issues**: 107 · **Open issues**: 2 · **Commits**: 290
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 1 | 0 | 1 | 2 | 2 |
-| last60d | 2026-10-03 | 2 | 5 | 0 | 2 | 2 | 14 |
-| 90d | 2026-09-03 | 2 | 5 | 0 | 2 | 2 | 14 |
-| last180d | 2026-06-05 | 6 | 20 | 0 | 6 | 2 | 37 |
-| 360d | 2025-12-07 | 11 | 24 | 0 | 12 | 2 | 58 |
-| last720d | 2024-12-12 | 14 | 30 | 0 | 33 | 2 | 96 |
+| 30d | 2026-11-04 | 0 | 1 | 0 | 1 | 2 | 3 |
+| last60d | 2026-10-05 | 2 | 5 | 0 | 2 | 2 | 15 |
+| 90d | 2026-09-05 | 2 | 5 | 0 | 2 | 2 | 15 |
+| last180d | 2026-06-07 | 6 | 20 | 0 | 6 | 2 | 38 |
+| 360d | 2025-12-09 | 11 | 24 | 0 | 12 | 2 | 59 |
+| last720d | 2024-12-14 | 14 | 30 | 0 | 33 | 2 | 97 |
 
 ## Release assets
 
@@ -106,4 +106,4 @@ Install metadata for doggo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:47:17Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:32:47Z._
