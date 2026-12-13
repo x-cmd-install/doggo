@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,583 · **Forks**: 157 · **Open issues**: 111 · **Contributors**: 42
+- **Stars**: 4,585 · **Forks**: 158 · **Open issues**: 111 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 2 | 3 | 5 | 0 | 4 |
-| last60d | 2026-10-13 | 1 | 5 | 3 | 6 | 0 | 13 |
-| 90d | 2026-09-13 | 2 | 7 | 3 | 6 | 0 | 17 |
-| last180d | 2026-06-15 | 6 | 20 | 3 | 10 | 0 | 39 |
-| 360d | 2025-12-17 | 11 | 25 | 3 | 15 | 0 | 59 |
-| last720d | 2024-12-22 | 14 | 31 | 3 | 35 | 0 | 99 |
+| 30d | 2026-11-13 | 0 | 2 | 3 | 5 | 0 | 4 |
+| last60d | 2026-10-14 | 1 | 5 | 3 | 6 | 0 | 13 |
+| 90d | 2026-09-14 | 2 | 7 | 3 | 6 | 0 | 17 |
+| last180d | 2026-06-16 | 6 | 20 | 3 | 10 | 0 | 38 |
+| 360d | 2025-12-18 | 11 | 25 | 3 | 15 | 0 | 55 |
+| last720d | 2024-12-23 | 14 | 31 | 3 | 35 | 0 | 99 |
 
 ## Release assets
 
@@ -97,6 +97,19 @@ Lowest-scoring checks:
 | [doggo_1.4.2_checksums.txt](https://github.com/mr-karan/doggo/releases/download/v1.4.2/doggo_1.4.2_checksums.txt) | 2.3 KiB | `other` |
 | [doggo_web_1.4.2_linux_amd64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.4.2/doggo_web_1.4.2_linux_amd64.tar.gz) | 5.7 MiB | `native/linux/x64` |
 
+## Distribution status
+
+Reported by **54** distros on [repology.org](https://repology.org/project/doggo). **13** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.4.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `1.4.2` | ✅ latest |
+| Void | `1.4.1` | ⚠️ outdated |
+| Alpine edge | `1.1.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.4.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for doggo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `doggo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -106,4 +119,4 @@ Install metadata for doggo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:52:32Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:34:30Z._

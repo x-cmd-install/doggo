@@ -48,7 +48,7 @@ x install doggo
 
 ## 流行度
 
-- **Star**: 4,583 · **Fork**: 157 · **开放 issue**: 111 · **贡献者**: 42
+- **Star**: 4,585 · **Fork**: 158 · **开放 issue**: 111 · **贡献者**: 42
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install doggo
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 2 | 3 | 5 | 0 | 4 |
-| last60d | 2026-10-13 | 1 | 5 | 3 | 6 | 0 | 13 |
-| 90d | 2026-09-13 | 2 | 7 | 3 | 6 | 0 | 17 |
-| last180d | 2026-06-15 | 6 | 20 | 3 | 10 | 0 | 39 |
-| 360d | 2025-12-17 | 11 | 25 | 3 | 15 | 0 | 59 |
-| last720d | 2024-12-22 | 14 | 31 | 3 | 35 | 0 | 99 |
+| 30d | 2026-11-13 | 0 | 2 | 3 | 5 | 0 | 4 |
+| last60d | 2026-10-14 | 1 | 5 | 3 | 6 | 0 | 13 |
+| 90d | 2026-09-14 | 2 | 7 | 3 | 6 | 0 | 17 |
+| last180d | 2026-06-16 | 6 | 20 | 3 | 10 | 0 | 38 |
+| 360d | 2025-12-18 | 11 | 25 | 3 | 15 | 0 | 55 |
+| last720d | 2024-12-23 | 14 | 31 | 3 | 35 | 0 | 99 |
 
 ## Release 资产
 
@@ -97,6 +97,19 @@ x install doggo
 | [doggo_1.4.2_checksums.txt](https://github.com/mr-karan/doggo/releases/download/v1.4.2/doggo_1.4.2_checksums.txt) | 2.3 KiB | `other` |
 | [doggo_web_1.4.2_linux_amd64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.4.2/doggo_web_1.4.2_linux_amd64.tar.gz) | 5.7 MiB | `native/linux/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/doggo) 上共有 **54** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**35** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.4.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `1.4.2` | ✅ latest |
+| Void | `1.4.1` | ⚠️ outdated |
+| Alpine edge | `1.1.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.4.2` | ✅ latest |
+
 ## 改进这些数据
 
 doggo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `doggo` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +119,4 @@ doggo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:52:34Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:34:32Z._
