@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 89 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 0 · **Commits**: 298
+- **Releases**: 49 · **Merged PRs**: 89 · **Open PRs**: 2 · **Closed issues**: 111 · **Open issues**: 0 · **Commits**: 298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 6 | 0 | 5 | 0 | 10 |
-| last60d | 2026-10-15 | 2 | 9 | 0 | 6 | 0 | 19 |
-| 90d | 2026-09-15 | 3 | 11 | 0 | 6 | 0 | 23 |
-| last180d | 2026-06-17 | 7 | 24 | 0 | 10 | 0 | 44 |
-| 360d | 2025-12-19 | 12 | 29 | 0 | 15 | 0 | 61 |
-| last720d | 2024-12-24 | 15 | 35 | 0 | 35 | 0 | 105 |
+| 30d | 2026-11-15 | 1 | 6 | 2 | 5 | 0 | 10 |
+| last60d | 2026-10-16 | 2 | 9 | 2 | 6 | 0 | 19 |
+| 90d | 2026-09-16 | 3 | 11 | 2 | 6 | 0 | 23 |
+| last180d | 2026-06-18 | 7 | 24 | 2 | 10 | 0 | 44 |
+| 360d | 2025-12-20 | 12 | 29 | 2 | 15 | 0 | 61 |
+| last720d | 2024-12-25 | 15 | 35 | 2 | 35 | 0 | 105 |
 
 ## Release assets
 
@@ -100,12 +100,12 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **54** distros on [repology.org](https://repology.org/project/doggo). **3** are ✅ on the latest upstream release, **45** are ⚠️ on an older version.
+Reported by **54** distros on [repology.org](https://repology.org/project/doggo). **5** are ✅ on the latest upstream release, **43** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Arch | `1.4.2` | ⚠️ outdated |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Arch | `1.5.0` | ✅ latest |
+| Homebrew | `1.5.0` | ✅ latest |
 | Nix unstable | `1.4.2` | ⚠️ outdated |
 | Void | `1.4.1` | ⚠️ outdated |
 | Alpine edge | `1.1.5` | ⚠️ outdated |
@@ -120,4 +120,4 @@ Install metadata for doggo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:26:50Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:42:22Z._
