@@ -24,6 +24,24 @@
     - ianbashford@gmail.com
   licenses:
     - GPL-3.0-only
+- repo: alt_p11
+  srcname: doggo
+  binnames:
+    - doggo
+    - doggo-debuginfo
+    - doggo-web
+    - doggo-web-debuginfo
+  visiblename: doggo
+  version: 1.1.5
+  origversion: 1.1.5-alt2
+  status: outdated
+  summary: Command-line DNS Client for Humans.
+  maintainers:
+    - zerospirit@altlinux.org
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Monitoring
 - repo: alpine_3_22
   subrepo: community
   srcname: doggo
@@ -258,13 +276,6 @@
     - wanghao03@loongson.cn
   licenses:
     - GPL-3.0-only
-- repo: homebrew
-  srcname: doggo
-  visiblename: doggo
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line DNS Client for Humans
 - repo: alpine_edge
   subrepo: community
   srcname: doggo
@@ -291,24 +302,6 @@
     - wanghao03@loongson.cn
   licenses:
     - GPL-3.0-only
-- repo: alt_p11
-  srcname: doggo
-  binnames:
-    - doggo
-    - doggo-debuginfo
-    - doggo-web
-    - doggo-web-debuginfo
-  visiblename: doggo
-  version: 1.1.5
-  origversion: 1.1.5-alt2
-  status: outdated
-  summary: Command-line DNS Client for Humans.
-  maintainers:
-    - zerospirit@altlinux.org
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Monitoring
 - repo: altsisyphus
   srcname: doggo
   binnames:
@@ -344,9 +337,9 @@
   srcname: doggo
   binname: doggo
   visiblename: doggo
-  version: 1.4.2
-  origversion: 1.4.2-1
-  status: outdated
+  version: 1.5.0
+  origversion: 1.5.0-1
+  status: newest
   summary: Command-line DNS Client for Humans
   licenses:
     - GPL-3.0-only
@@ -423,6 +416,13 @@
   version: 1.5.0
   origversion: null
   status: newest
+  summary: Command-line DNS Client for Humans
+- repo: homebrew
+  srcname: doggo
+  visiblename: doggo
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Command-line DNS Client for Humans
 - repo: liguros_stable
   srcname: net-dns/doggo
@@ -521,9 +521,9 @@
   srcname: doggo
   binname: doggo
   visiblename: doggo
-  version: 1.4.2
-  origversion: 1.4.2-1
-  status: outdated
+  version: 1.5.0
+  origversion: 1.5.0-1
+  status: newest
   summary: Command-line DNS Client for Humans
   licenses:
     - GPL-3.0-only
