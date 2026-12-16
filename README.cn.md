@@ -48,22 +48,22 @@ x install doggo
 
 ## 流行度
 
-- **Star**: 4,586 · **Fork**: 158 · **开放 issue**: 111 · **贡献者**: 46
+- **Star**: 4,587 · **Fork**: 159 · **开放 issue**: 112 · **贡献者**: 46
 
 ## 累计统计
 
-- **发布数**: 49 · **已合并 PR**: 89 · **开放 PR**: 2 · **已关闭 issue**: 111 · **开放 issue**: 0 · **提交数**: 298
+- **发布数**: 49 · **已合并 PR**: 89 · **开放 PR**: 3 · **已关闭 issue**: 111 · **开放 issue**: 1 · **提交数**: 298
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 6 | 2 | 5 | 0 | 10 |
-| last60d | 2026-10-16 | 2 | 9 | 2 | 6 | 0 | 19 |
-| 90d | 2026-09-16 | 3 | 11 | 2 | 6 | 0 | 23 |
-| last180d | 2026-06-18 | 7 | 24 | 2 | 10 | 0 | 44 |
-| 360d | 2025-12-20 | 12 | 29 | 2 | 15 | 0 | 61 |
-| last720d | 2024-12-25 | 15 | 35 | 2 | 35 | 0 | 105 |
+| 30d | 2026-11-16 | 1 | 6 | 3 | 5 | 1 | 10 |
+| last60d | 2026-10-17 | 2 | 9 | 3 | 6 | 1 | 19 |
+| 90d | 2026-09-17 | 3 | 11 | 3 | 6 | 1 | 23 |
+| last180d | 2026-06-19 | 7 | 24 | 3 | 10 | 1 | 44 |
+| 360d | 2025-12-21 | 11 | 29 | 3 | 15 | 1 | 61 |
+| last720d | 2024-12-26 | 15 | 35 | 3 | 35 | 1 | 105 |
 
 ## Release 资产
 
@@ -98,19 +98,6 @@ x install doggo
 | [doggo_1.5.0_checksums.txt](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo_1.5.0_checksums.txt) | 2.4 KiB | `other` |
 | [doggo_web_1.5.0_linux_amd64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo_web_1.5.0_linux_amd64.tar.gz) | 5.7 MiB | `native/linux/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/doggo) 上共有 **54** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**43** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.5.0` | ✅ latest |
-| Homebrew | `1.5.0` | ✅ latest |
-| Nix unstable | `1.4.2` | ⚠️ outdated |
-| Void | `1.4.1` | ⚠️ outdated |
-| Alpine edge | `1.1.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.4.2` | ⚠️ outdated |
-
 ## 改进这些数据
 
 doggo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `doggo` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -120,4 +107,4 @@ doggo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:42:23Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T14:26:10Z._
