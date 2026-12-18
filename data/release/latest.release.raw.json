@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5886840,
       "digest": "sha256:4afa152c61c043169de995a01c13a943a435b850d479060c1e516ec371e86758",
-      "download_count": 104,
+      "download_count": 144,
       "created_at": "2026-12-14T05:23:50Z",
       "updated_at": "2026-12-14T05:23:51Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-darwin-aarch64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6400370,
       "digest": "sha256:d21544599a3ca39baa0cee063f586d4a2d8fc73c43667786a0c93fc43d97fd37",
-      "download_count": 32,
+      "download_count": 35,
       "created_at": "2026-12-14T05:23:48Z",
       "updated_at": "2026-12-14T05:23:49Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-darwin-x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5594069,
       "digest": "sha256:d89c906ae017c1eb43da800883c366334ab84c360244cbb76d2d2b3483324891",
-      "download_count": 84,
+      "download_count": 101,
       "created_at": "2026-12-14T05:23:47Z",
       "updated_at": "2026-12-14T05:23:48Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-aarch64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5967564,
       "digest": "sha256:007538427f005d6ea192a61b31a9a9b35916f4f58d1acd9c9d64367262a9ca5c",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-12-14T05:23:54Z",
       "updated_at": "2026-12-14T05:23:55Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-arm.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5975945,
       "digest": "sha256:155f257ffe07dfbc77fa1106490772e79593e36ecd26def8d48994d764af17a6",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-14T05:23:52Z",
       "updated_at": "2026-12-14T05:23:52Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-armv6.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5967564,
       "digest": "sha256:007538427f005d6ea192a61b31a9a9b35916f4f58d1acd9c9d64367262a9ca5c",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-14T05:23:52Z",
       "updated_at": "2026-12-14T05:23:53Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-armv7.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 6027238,
       "digest": "sha256:4cdbf2a3bbace413870dbe4582872a18e77667b1e7ea32b11cdf48751672742b",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-14T05:23:47Z",
       "updated_at": "2026-12-14T05:23:48Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-i386.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6218077,
       "digest": "sha256:61e05402b9f00b7e9a655f2c2f78b82a9c5d1465c0080e38998110dc75b07614",
-      "download_count": 723,
+      "download_count": 898,
       "created_at": "2026-12-14T05:23:49Z",
       "updated_at": "2026-12-14T05:23:50Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-x86_64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 6230131,
       "digest": "sha256:0364a8d6a1a545f88e4e0ef5ad9eae5076f5e895d26acf846a01bb4384f8cddb",
-      "download_count": 30,
+      "download_count": 35,
       "created_at": "2026-12-14T05:23:51Z",
       "updated_at": "2026-12-14T05:23:51Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-i386.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 6321664,
       "digest": "sha256:be0131bf37382c3bd2ee66f27d4ae58d70906e8d3724f1bd4533676403e53307",
-      "download_count": 395,
+      "download_count": 475,
       "created_at": "2026-12-14T05:23:49Z",
       "updated_at": "2026-12-14T05:23:50Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-x86_64.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 2496,
       "digest": "sha256:ce4748b973aa476074fe1b6452a4e6af458c530e9ca8fbab743b8db60d2c140e",
-      "download_count": 158,
+      "download_count": 200,
       "created_at": "2026-12-14T05:23:55Z",
       "updated_at": "2026-12-14T05:23:55Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo_1.5.0_checksums.txt"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 5956757,
       "digest": "sha256:e0fa0468c486b464a09d04bfbfc9c495cfffd1c27a4066aebfddec972d70d573",
-      "download_count": 32,
+      "download_count": 38,
       "created_at": "2026-12-14T05:23:55Z",
       "updated_at": "2026-12-14T05:23:56Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo_web_1.5.0_linux_amd64.tar.gz"
