@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,587 · **Forks**: 160 · **Open issues**: 114 · **Contributors**: 47
+- **Stars**: 4,588 · **Forks**: 160 · **Open issues**: 114 · **Contributors**: 47
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 10 | 0 | 6 | 1 | 14 |
-| last60d | 2026-10-20 | 2 | 13 | 0 | 8 | 1 | 23 |
-| 90d | 2026-09-20 | 3 | 15 | 0 | 8 | 1 | 27 |
-| last180d | 2026-06-22 | 7 | 28 | 0 | 12 | 1 | 48 |
-| 360d | 2025-12-24 | 11 | 33 | 0 | 16 | 1 | 65 |
-| last720d | 2024-12-29 | 15 | 39 | 0 | 37 | 1 | 109 |
+| 30d | 2026-11-20 | 1 | 10 | 0 | 6 | 1 | 13 |
+| last60d | 2026-10-21 | 2 | 13 | 0 | 8 | 1 | 16 |
+| 90d | 2026-09-21 | 3 | 15 | 0 | 8 | 1 | 27 |
+| last180d | 2026-06-23 | 7 | 28 | 0 | 12 | 1 | 45 |
+| 360d | 2025-12-25 | 11 | 33 | 0 | 16 | 1 | 65 |
+| last720d | 2024-12-30 | 15 | 39 | 0 | 37 | 1 | 109 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for doggo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:12:38Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:00:44Z._
