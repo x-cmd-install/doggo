@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,589 · **Forks**: 160 · **Open issues**: 114 · **Contributors**: 47
+- **Stars**: 4,593 · **Forks**: 160 · **Open issues**: 114 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 93 · **Open PRs**: 0 · **Closed issues**: 113 · **Open issues**: 1 · **Commits**: 302
+- **Releases**: 49 · **Merged PRs**: 93 · **Open PRs**: 3 · **Closed issues**: 113 · **Open issues**: 1 · **Commits**: 302
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 10 | 0 | 4 | 1 | 13 |
-| last60d | 2026-10-23 | 1 | 13 | 0 | 8 | 1 | 16 |
-| 90d | 2026-09-23 | 3 | 15 | 0 | 8 | 1 | 27 |
-| last180d | 2026-06-25 | 6 | 27 | 0 | 12 | 1 | 45 |
-| 360d | 2025-12-27 | 11 | 33 | 0 | 16 | 1 | 65 |
-| last720d | 2025-01-01 | 15 | 39 | 0 | 37 | 1 | 109 |
+| 30d | 2026-11-23 | 1 | 10 | 3 | 4 | 1 | 13 |
+| last60d | 2026-10-24 | 1 | 13 | 3 | 8 | 1 | 16 |
+| 90d | 2026-09-24 | 3 | 15 | 3 | 8 | 1 | 27 |
+| last180d | 2026-06-26 | 6 | 27 | 3 | 12 | 1 | 45 |
+| 360d | 2025-12-28 | 11 | 33 | 3 | 16 | 1 | 65 |
+| last720d | 2025-01-02 | 15 | 39 | 3 | 37 | 1 | 109 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for doggo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:45:21Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:06:26Z._
