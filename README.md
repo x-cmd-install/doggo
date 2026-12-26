@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 10 | 6 | 4 | 1 | 13 |
-| last60d | 2026-10-26 | 1 | 12 | 6 | 7 | 1 | 16 |
-| 90d | 2026-09-26 | 3 | 15 | 6 | 8 | 1 | 27 |
-| last180d | 2026-06-28 | 6 | 27 | 6 | 12 | 1 | 45 |
-| 360d | 2025-12-30 | 11 | 33 | 6 | 16 | 1 | 65 |
-| last720d | 2025-01-04 | 15 | 39 | 6 | 37 | 1 | 109 |
+| 30d | 2026-11-26 | 1 | 10 | 6 | 4 | 1 | 13 |
+| last60d | 2026-10-27 | 1 | 12 | 6 | 7 | 1 | 16 |
+| 90d | 2026-09-27 | 3 | 15 | 6 | 8 | 1 | 27 |
+| last180d | 2026-06-29 | 6 | 27 | 6 | 12 | 1 | 45 |
+| 360d | 2025-12-31 | 11 | 33 | 6 | 16 | 1 | 65 |
+| last720d | 2025-01-05 | 15 | 39 | 6 | 37 | 1 | 109 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for doggo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:01:47Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:53:48Z._
