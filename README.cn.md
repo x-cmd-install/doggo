@@ -14,11 +14,11 @@ x install doggo
 
 ## 代码洞察
 
-合计: **14,721** 行代码（覆盖前 5 种语言、共 **66** 个文件）。
+合计: **15,369** 行代码（覆盖前 5 种语言、共 **66** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 12,816 | 918 | 1,500 | 54 |
+| Go | 13,464 | 958 | 1,568 | 54 |
 | Css | 642 | 20 | 121 | 3 |
 | Sh | 416 | 6 | 82 | 3 |
 | JavaScript | 377 | 20 | 69 | 4 |
@@ -42,61 +42,61 @@ x install doggo
 
 ## 发布
 
-- **最新版本**: `v1.5.0` (2026-12-14)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v1.5.1` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 28 个
 
 ## 流行度
 
-- **Star**: 4,600 · **Fork**: 160 · **开放 issue**: 114 · **贡献者**: 47
+- **Star**: 4,602 · **Fork**: 161 · **开放 issue**: 114 · **贡献者**: 50
 
 ## 累计统计
 
-- **发布数**: 49 · **已合并 PR**: 93 · **开放 PR**: 6 · **已关闭 issue**: 113 · **开放 issue**: 1 · **提交数**: 302
+- **发布数**: 50 · **已合并 PR**: 100 · **开放 PR**: 0 · **已关闭 issue**: 114 · **开放 issue**: 0 · **提交数**: 310
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 10 | 6 | 4 | 1 | 12 |
-| last60d | 2026-10-30 | 1 | 11 | 6 | 7 | 1 | 15 |
-| 90d | 2026-09-30 | 3 | 15 | 6 | 8 | 1 | 27 |
-| last180d | 2026-07-02 | 6 | 27 | 6 | 12 | 1 | 45 |
-| 360d | 2026-01-03 | 11 | 33 | 6 | 16 | 1 | 63 |
-| last720d | 2025-01-08 | 15 | 39 | 6 | 36 | 1 | 109 |
+| 30d | 2026-11-30 | 2 | 17 | 0 | 5 | 0 | 20 |
+| last60d | 2026-10-31 | 2 | 18 | 0 | 8 | 0 | 23 |
+| 90d | 2026-10-01 | 4 | 22 | 0 | 9 | 0 | 35 |
+| last180d | 2026-07-03 | 7 | 34 | 0 | 13 | 0 | 53 |
+| 360d | 2026-01-04 | 12 | 39 | 0 | 17 | 0 | 71 |
+| last720d | 2025-01-09 | 16 | 46 | 0 | 37 | 0 | 117 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [doggo-darwin-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-darwin-aarch64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
-| [doggo-darwin-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-darwin-x86_64.tar.gz) | 6.1 MiB | `native/darwin/x64` |
-| [doggo-freebsd-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-freebsd-aarch64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
-| [doggo-freebsd-arm.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-freebsd-arm.tar.gz) | 5.7 MiB | `native/linux/arm` |
-| [doggo-freebsd-armv7.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-freebsd-armv7.tar.gz) | 5.7 MiB | `native/linux/arm` |
-| [doggo-freebsd-i386.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-freebsd-i386.tar.gz) | 5.7 MiB | `native/linux/x86` |
-| [doggo-freebsd-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-freebsd-x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
-| [doggo-linux-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-aarch64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
-| [doggo-linux-arm.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-arm.tar.gz) | 5.7 MiB | `native/linux/arm` |
-| [doggo-linux-armv6.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-armv6.tar.gz) | 5.7 MiB | `native/linux/arm` |
-| [doggo-linux-armv7.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-armv7.tar.gz) | 5.7 MiB | `native/linux/arm` |
-| [doggo-linux-i386.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-i386.tar.gz) | 5.7 MiB | `native/linux/x86` |
-| [doggo-linux-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-linux-x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
-| [doggo-netbsd-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-netbsd-aarch64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
-| [doggo-netbsd-arm.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-netbsd-arm.tar.gz) | 5.6 MiB | `native/linux/arm` |
-| [doggo-netbsd-armv7.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-netbsd-armv7.tar.gz) | 5.6 MiB | `native/linux/arm` |
-| [doggo-netbsd-i386.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-netbsd-i386.tar.gz) | 5.6 MiB | `native/linux/x86` |
-| [doggo-netbsd-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-netbsd-x86_64.tar.gz) | 5.8 MiB | `native/linux/x64` |
-| [doggo-openbsd-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-openbsd-aarch64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
-| [doggo-openbsd-arm.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-openbsd-arm.tar.gz) | 5.6 MiB | `native/linux/arm` |
-| [doggo-openbsd-armv7.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-openbsd-armv7.tar.gz) | 5.6 MiB | `native/linux/arm` |
-| [doggo-openbsd-i386.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-openbsd-i386.tar.gz) | 5.7 MiB | `native/linux/x86` |
-| [doggo-openbsd-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-openbsd-x86_64.tar.gz) | 5.8 MiB | `native/linux/x64` |
-| [doggo-windows-aarch64.zip](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-aarch64.zip) | 5.4 MiB | `native/win/arm64` |
-| [doggo-windows-i386.zip](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-i386.zip) | 5.9 MiB | `native/win/x64` |
-| [doggo-windows-x86_64.zip](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-x86_64.zip) | 6.0 MiB | `native/win/x64` |
-| [doggo_1.5.0_checksums.txt](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo_1.5.0_checksums.txt) | 2.4 KiB | `other` |
-| [doggo_web_1.5.0_linux_amd64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo_web_1.5.0_linux_amd64.tar.gz) | 5.7 MiB | `native/linux/x64` |
+| [doggo-darwin-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-darwin-aarch64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
+| [doggo-darwin-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-darwin-x86_64.tar.gz) | 6.1 MiB | `native/darwin/x64` |
+| [doggo-freebsd-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-freebsd-aarch64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
+| [doggo-freebsd-arm.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-freebsd-arm.tar.gz) | 5.7 MiB | `native/linux/arm` |
+| [doggo-freebsd-armv7.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-freebsd-armv7.tar.gz) | 5.7 MiB | `native/linux/arm` |
+| [doggo-freebsd-i386.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-freebsd-i386.tar.gz) | 5.7 MiB | `native/linux/x86` |
+| [doggo-freebsd-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-freebsd-x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
+| [doggo-linux-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-aarch64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
+| [doggo-linux-arm.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-arm.tar.gz) | 5.7 MiB | `native/linux/arm` |
+| [doggo-linux-armv6.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-armv6.tar.gz) | 5.7 MiB | `native/linux/arm` |
+| [doggo-linux-armv7.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-armv7.tar.gz) | 5.7 MiB | `native/linux/arm` |
+| [doggo-linux-i386.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-i386.tar.gz) | 5.8 MiB | `native/linux/x86` |
+| [doggo-linux-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
+| [doggo-netbsd-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-netbsd-aarch64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
+| [doggo-netbsd-arm.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-netbsd-arm.tar.gz) | 5.6 MiB | `native/linux/arm` |
+| [doggo-netbsd-armv7.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-netbsd-armv7.tar.gz) | 5.6 MiB | `native/linux/arm` |
+| [doggo-netbsd-i386.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-netbsd-i386.tar.gz) | 5.6 MiB | `native/linux/x86` |
+| [doggo-netbsd-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-netbsd-x86_64.tar.gz) | 5.8 MiB | `native/linux/x64` |
+| [doggo-openbsd-aarch64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-openbsd-aarch64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
+| [doggo-openbsd-arm.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-openbsd-arm.tar.gz) | 5.6 MiB | `native/linux/arm` |
+| [doggo-openbsd-armv7.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-openbsd-armv7.tar.gz) | 5.6 MiB | `native/linux/arm` |
+| [doggo-openbsd-i386.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-openbsd-i386.tar.gz) | 5.7 MiB | `native/linux/x86` |
+| [doggo-openbsd-x86_64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-openbsd-x86_64.tar.gz) | 5.8 MiB | `native/linux/x64` |
+| [doggo-windows-aarch64.zip](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-windows-aarch64.zip) | 5.4 MiB | `native/win/arm64` |
+| [doggo-windows-i386.zip](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-windows-i386.zip) | 5.9 MiB | `native/win/x64` |
+| [doggo-windows-x86_64.zip](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-windows-x86_64.zip) | 6.0 MiB | `native/win/x64` |
+| [doggo_1.5.1_checksums.txt](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo_1.5.1_checksums.txt) | 2.4 KiB | `other` |
+| [doggo_web_1.5.1_linux_amd64.tar.gz](https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo_web_1.5.1_linux_amd64.tar.gz) | 5.7 MiB | `native/linux/x64` |
 
 ## 改进这些数据
 
@@ -107,4 +107,4 @@ doggo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:11:15Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:26:08Z._
