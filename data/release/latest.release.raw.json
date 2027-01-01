@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5887986,
       "digest": "sha256:420f2e75adce1878a626cbe4b942ef1c0a56a1f44e49dfa42249be481742329c",
-      "download_count": 29,
+      "download_count": 61,
       "created_at": "2026-12-30T06:01:30Z",
       "updated_at": "2026-12-30T06:01:31Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-darwin-aarch64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6401713,
       "digest": "sha256:974fff8ad55d16e91f24f6e7b8978a417c000f4baf2a6f17d052a8d7513250df",
-      "download_count": 15,
+      "download_count": 19,
       "created_at": "2026-12-30T06:01:26Z",
       "updated_at": "2026-12-30T06:01:37Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-darwin-x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5595991,
       "digest": "sha256:c435d54b558cebbb354461d5efc05eb7696273e1edfe78dd1d44969a2ada9f11",
-      "download_count": 42,
+      "download_count": 69,
       "created_at": "2026-12-30T06:01:23Z",
       "updated_at": "2026-12-30T06:01:23Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-aarch64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5970635,
       "digest": "sha256:336fd714d6e9b8439d0cb49b05d2045367bf02c26799ecb977e453de92d273e9",
-      "download_count": 13,
+      "download_count": 18,
       "created_at": "2026-12-30T06:01:36Z",
       "updated_at": "2026-12-30T06:01:37Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-arm.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5978598,
       "digest": "sha256:b5fef77aea6bd6f0a12828a21501323ecd39b9e019f0fb91dfe6bcd934a59c87",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-30T06:01:32Z",
       "updated_at": "2026-12-30T06:01:32Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-armv6.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5970635,
       "digest": "sha256:336fd714d6e9b8439d0cb49b05d2045367bf02c26799ecb977e453de92d273e9",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-30T06:01:31Z",
       "updated_at": "2026-12-30T06:01:44Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-armv7.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 6032222,
       "digest": "sha256:76d7d7a05e40065b6fa7d8f69af2f5fcea3d11b0d9747c2f6181f1c52f178002",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-30T06:01:24Z",
       "updated_at": "2026-12-30T06:01:25Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-i386.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6221474,
       "digest": "sha256:c8083a13bd33e5b089ae2601b082d806e153fa3cba16f9f9e402974ed995302e",
-      "download_count": 204,
+      "download_count": 430,
       "created_at": "2026-12-30T06:01:25Z",
       "updated_at": "2026-12-30T06:01:26Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-x86_64.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 5617957,
       "digest": "sha256:b81d6b87190e1ca831500f7f8b611c9d0af6293319c5e14e85ff6361bfe72e52",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-12-30T06:01:23Z",
       "updated_at": "2026-12-30T06:01:24Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-windows-aarch64.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 6233262,
       "digest": "sha256:e46e9acba071adf8df9330b18847c053b4c66fef1c13c00d24d53b6589e4bc30",
-      "download_count": 29,
+      "download_count": 43,
       "created_at": "2026-12-30T06:01:33Z",
       "updated_at": "2026-12-30T06:01:34Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-windows-i386.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 6325605,
       "digest": "sha256:d1d72001edcd5cea254e754367f2837a5d52493bc67ccdc71760b309baac62d6",
-      "download_count": 297,
+      "download_count": 430,
       "created_at": "2026-12-30T06:01:23Z",
       "updated_at": "2026-12-30T06:01:25Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-windows-x86_64.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 2496,
       "digest": "sha256:a94708b8bd1e8603cb241e14ec56df02bbd02ee9569730a679e046fe51457eb4",
-      "download_count": 100,
+      "download_count": 182,
       "created_at": "2026-12-30T06:01:41Z",
       "updated_at": "2026-12-30T06:01:41Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo_1.5.1_checksums.txt"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 5961102,
       "digest": "sha256:e56100a9fce612b5cbcc4b4e4bb23fb41c57fae0f9dea689d168d8e94b041653",
-      "download_count": 37,
+      "download_count": 60,
       "created_at": "2026-12-30T06:01:40Z",
       "updated_at": "2026-12-30T06:01:41Z",
       "browser_download_url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo_web_1.5.1_linux_amd64.tar.gz"
@@ -1050,8 +1050,8 @@
   "body": "## Changelog\n### Bug fixes\n* 3adedbb84bcc6144485ba42160c62ab13daa1884: fix(app): reject a nameserver with no host (#287) (@Neaj-Morshad-101)\n* 4d4816c0fe3d3e14bf42caf599d47a7f19fa0b2e: fix(app): reject invalid DNS class values (#285) (@sevenv1)\n* 9e2b3fc81817d007a6dd2a63771a02a6ebcf9fe1: fix(cli): apply --reverse to Globalping lookups (#286) (@pacocartones)\n* 82a09fd7ed4531e87e8a888bf692dc46879c8780: fix(cli): convert IDN names for authoritative lookups (#277) (@pacocartones)\n* 112a8691be3cd3971c9a286fac6f7dc1f5547e1b: fix(cli): reject boolean options with an invalid value (#289) (@pacocartones)\n* 237420a5c01e1917da327bd1f3c799024ecb7bb5: fix(config): load ~/.config/doggo/config.toml on macOS and Windows (#280) (@rehaanajani)\n* 377a6d1135ef45899ed5651bfb8ad57136891aa0: fix(darwin): collect search domains from supplemental scutil resolvers (#290) (@AnityaLab)\n* a27890708f44df3f65de08390b3744ce514ac1d9: fix(doh): preserve query parameters on GET fallback (#284) (@sevenv1)\n* e92e5706100a5dcbaacf9303b4d05d7c812c2464: fix(resolvers): send a client cookie with --cookie (#278) (@pacocartones)\n* e13172b02dbae1ab2619cf413e5e9adaed5cf499: fix(resolvers): show status for empty DNS replies (#282) (@mr-karan)\n* 74adba1e5906908ce9fa50a4cd4c6eeed3aa2aa5: fix(web): reject invalid ecs values in lookup requests (#288) (@pacocartones)\n### Others\n* 2c649a504fa17ee0f2fc41a6cb8036c8b011c886: chore(release): prepare v1.5.1 (@mr-karan)\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/mr-karan/doggo/releases/503496612/reactions",
-    "total_count": 3,
-    "+1": 1,
+    "total_count": 4,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
