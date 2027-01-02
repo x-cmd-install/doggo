@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-:dog: Command-line DNS Client for Humans. Written in Golang
+🐶 Command-line DNS Client for Humans. Written in Golang
 
 [![x-cmd/install — doggo Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/doggo.svg)](https://x-cmd.com/install/doggo)
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,601 · **Forks**: 161 · **Open issues**: 114 · **Contributors**: 50
+- **Stars**: 4,603 · **Forks**: 161 · **Open issues**: 114 · **Contributors**: 50
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 17 | 0 | 5 | 0 | 20 |
-| last60d | 2026-11-02 | 2 | 18 | 0 | 8 | 0 | 23 |
-| 90d | 2026-10-03 | 4 | 22 | 0 | 9 | 0 | 35 |
-| last180d | 2026-07-05 | 7 | 34 | 0 | 13 | 0 | 53 |
-| 360d | 2026-01-06 | 11 | 39 | 0 | 17 | 0 | 71 |
-| last720d | 2025-01-11 | 16 | 46 | 0 | 37 | 0 | 117 |
+| 30d | 2026-12-03 | 2 | 17 | 0 | 5 | 0 | 20 |
+| last60d | 2026-11-03 | 2 | 18 | 0 | 8 | 0 | 23 |
+| 90d | 2026-10-04 | 4 | 22 | 0 | 9 | 0 | 35 |
+| last180d | 2026-07-06 | 7 | 34 | 0 | 13 | 0 | 53 |
+| 360d | 2026-01-07 | 11 | 39 | 0 | 17 | 0 | 71 |
+| last720d | 2025-01-12 | 16 | 46 | 0 | 37 | 0 | 117 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for doggo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:54:52Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:14:30Z._

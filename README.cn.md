@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-:dog: Command-line DNS Client for Humans. Written in Golang
+🐶 Command-line DNS Client for Humans. Written in Golang
 
 [![x-cmd/install — doggo Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/doggo.svg?lang=zh)](https://x-cmd.com/install/doggo)
 
@@ -48,7 +48,7 @@ x install doggo
 
 ## 流行度
 
-- **Star**: 4,601 · **Fork**: 161 · **开放 issue**: 114 · **贡献者**: 50
+- **Star**: 4,603 · **Fork**: 161 · **开放 issue**: 114 · **贡献者**: 50
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install doggo
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 17 | 0 | 5 | 0 | 20 |
-| last60d | 2026-11-02 | 2 | 18 | 0 | 8 | 0 | 23 |
-| 90d | 2026-10-03 | 4 | 22 | 0 | 9 | 0 | 35 |
-| last180d | 2026-07-05 | 7 | 34 | 0 | 13 | 0 | 53 |
-| 360d | 2026-01-06 | 11 | 39 | 0 | 17 | 0 | 71 |
-| last720d | 2025-01-11 | 16 | 46 | 0 | 37 | 0 | 117 |
+| 30d | 2026-12-03 | 2 | 17 | 0 | 5 | 0 | 20 |
+| last60d | 2026-11-03 | 2 | 18 | 0 | 8 | 0 | 23 |
+| 90d | 2026-10-04 | 4 | 22 | 0 | 9 | 0 | 35 |
+| last180d | 2026-07-06 | 7 | 34 | 0 | 13 | 0 | 53 |
+| 360d | 2026-01-07 | 11 | 39 | 0 | 17 | 0 | 71 |
+| last720d | 2025-01-12 | 16 | 46 | 0 | 37 | 0 | 117 |
 
 ## Release 资产
 
@@ -107,4 +107,4 @@ doggo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:54:53Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:14:30Z._
